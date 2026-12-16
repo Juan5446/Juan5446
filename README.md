@@ -15,7 +15,7 @@ Estudié Ingeniería en TIC (carrera trunca en 6.º semestre) y actualmente curs
 
 ## Proyectos
 
-- **EstudioTes**: mi estudio de diseño y desarrollo web, en línea en https://stellar-trifle-c6079f.netlify.app
+- **EstudioTes**: mi estudio de diseño y desarrollo web, en línea en https://estudiotes.testelajuan12-2.workers.dev
 - **JuanBot**: chatbot que responde desde una base de conocimiento local
 - **Avenida Pingüino**: videojuego en Unity de un pingüino en un mundo postapocalíptico, acompañado de su mascota
 - **Araña robótica de rescate**: robot con IA para búsqueda y rescate en escombros, con sensores ultrasónicos y servomotores
@@ -24,4 +24,4 @@ Estudié Ingeniería en TIC (carrera trunca en 6.º semestre) y actualmente curs
 ## Contacto
 
 - LinkedIn: https://www.linkedin.com/in/juan-testela-008324201/
-- EstudioTes: https://stellar-trifle-c6079f.netlify.app
+- EstudioTes: https://estudiotes.testelajuan12-2.workers.dev
