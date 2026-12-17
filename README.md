@@ -25,3 +25,4 @@ Estudié Ingeniería en TIC (carrera trunca en 6.º semestre) y actualmente curs
 
 - LinkedIn: https://www.linkedin.com/in/juan-testela-008324201/
 - EstudioTes: https://estudiotes.testelajuan12-2.workers.dev
+- CV: https://cv-juan-testela.testelajuan12-2.workers.dev
